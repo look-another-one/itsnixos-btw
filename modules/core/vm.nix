@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   virtualisation.libvirtd = {
-    enable = true;
+    enable = false;
     qemu = {
       runAsRoot = true;
       swtpm.enable = true;
@@ -9,6 +9,6 @@
     };
   };
 
-  programs.virt-manager.enable = true;
+  programs.virt-manager.enable = false;
 
 }

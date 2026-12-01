@@ -12,8 +12,6 @@
       "SyncDisabled" = true;
       "RestoreOnStartup" = true;
       "ExtensionInstallForcelist" = [
-        "khncfooichmfjbepaaaebmommgaepoid" # uhook
-        "omoinegiohhgbikclijaniebjpkeopip" # clickbait remover
         "hfjbmagddngcpeloejdejnfgbamkjaeg" # vimuim c
         "eimadpbcbfnmbkopoojfekhnkhdbieeh" # darkreader
         "ghmbeldphafepmbegfdlkpapadhbakde" # proton pass

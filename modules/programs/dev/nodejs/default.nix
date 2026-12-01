@@ -2,7 +2,7 @@
 
 {
   environment.systemPackages = with pkgs; [
-    nodejs_24
+    # nodejs_24
     bun
   ];
 }

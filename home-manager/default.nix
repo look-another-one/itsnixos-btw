@@ -21,7 +21,6 @@
     ### Media
     ../modules/programs/media/imv/default.nix
     ../modules/programs/media/mpv/default.nix
-    ../modules/programs/media/vesktop/default.nix
 
     ### Shell
     ../modules/programs/shell/bash/default.nix
@@ -33,7 +32,6 @@
     ../modules/programs/tui/yazi/default.nix
 
     ### Desktop
-    ../modules/programs/desktop/noctalia/default.nix
     ../modules/programs/desktop/theme.nix
   ];
 

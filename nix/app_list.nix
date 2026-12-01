@@ -2,7 +2,15 @@
 {
 
   environment.systemPackages = with pkgs; [
-    quickshell
-    antigravity-cli
+    matugen
+    unzip
+    jq
+    rofi
+    appimage-run
+    # libreoffice
+    # texliveMedium
+    # distrobox
+    # brave-origin
   ];
+  programs.dconf.enable = true;
 }

@@ -34,6 +34,4 @@
     style.name = "adwaita-dark";
     style.package = pkgs.adwaita-qt;
   };
-
-  xdg.configFile."niri".source = ./niri/config;
 }

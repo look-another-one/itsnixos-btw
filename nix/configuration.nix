@@ -22,17 +22,19 @@
     ../modules/programs/media/obs-studio/default.nix
 
     ### Dev
-    ../modules/programs/dev/cpp/default.nix
-    ../modules/programs/dev/mysql/default.nix
+    # ../modules/programs/dev/cpp/default.nix
+    # ../modules/programs/dev/mysql/default.nix
     ../modules/programs/dev/nix/default.nix
     ../modules/programs/dev/nodejs/default.nix
     ../modules/programs/dev/python/default.nix
+    ../modules/programs/dev/rust/default.nix
 
     ### Media
     ../modules/programs/media/localsend/default.nix
 
-    ../modules/programs/desktop/niri/default.nix
     ../modules/programs/editor/vim/default.nix
+    ../modules/programs/desktop/dms/default.nix
+    ../modules/programs/desktop/mangowm/default.nix
   ];
 
   time.timeZone = "Asia/Karachi";
