@@ -151,6 +151,26 @@
         "type": "github"
       }
     },
+    "luciole": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796748539,
+        "narHash": "sha256-H0DALPoz6L4poHiaal5Za0KfWXjPW/si3GZyvLy20sQ=",
+        "owner": "noctalia-dev",
+        "repo": "luciole",
+        "rev": "9af3520632a175e490db8c12ebf1ec8e30d5ced4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "luciole",
+        "type": "github"
+      }
+    },
     "mangowm": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -160,11 +180,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1796108254,
-        "narHash": "sha256-H/naLkz18MurmaZxcknRxRxmTrbZaqyp5S0ZqzGEyGY=",
+        "lastModified": 1796712143,
+        "narHash": "sha256-diSNbTOMC48iLTxHYYFAiF12zs+BKJrC5DnmLRyXTK4=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "6561f780fc381c05d25867157e62b15139064cf0",
+        "rev": "a4549d37eac9791a692b44de2ce2a0a3eb646b61",
         "type": "github"
       },
       "original": {
@@ -246,6 +266,7 @@
         "dms": "dms",
         "helium": "helium",
         "home-manager": "home-manager",
+        "luciole": "luciole",
         "mangowm": "mangowm",
         "nixpkgs": "nixpkgs",
         "nvf": "nvf"
