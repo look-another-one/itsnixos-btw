@@ -6,5 +6,9 @@
   };
   networking.networkmanager.enable = true;
   networking.hostName = "nixos-btw";
-  services.openssh.enable = true;
+  services.openssh = {
+    enable = true;
+    startWhenNeeded = true;
+  };
+  systemd.services.NetworkManager-wait-online.enable = false;
 }
