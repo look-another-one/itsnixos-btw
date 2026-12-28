@@ -37,4 +37,11 @@
     package = pkgs.mariadb;
   };
   systemd.services.mysql.wantedBy = lib.mkForce [ ];
+
+  # Docker, rootless (manual start). Includes compose and buildx.
+  virtualisation.docker.rootless = {
+    enable = true;
+    setSocketVariable = true;
+  };
+  systemd.user.services.docker.wantedBy = lib.mkForce [ ];
 }
