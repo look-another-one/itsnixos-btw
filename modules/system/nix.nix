@@ -5,10 +5,6 @@
     flake = "/home/humenbeing/itsnixos-btw";
   };
 
-  programs.nh.clean = {
-    enable = true;
-  };
-
   programs.nix-ld.enable = true;
 
   nix.settings = {

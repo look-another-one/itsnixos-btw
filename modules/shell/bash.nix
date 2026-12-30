@@ -26,33 +26,6 @@
     };
     interactiveShellInit = ''
       bind '"\C-h": backward-kill-word'
-
-      function y() {
-        local tmp="$(mktemp -t "yazi-cwd.XXXXX")"
-        command yazi "$@" --cwd-file="$tmp"
-        if cwd="$(<"$tmp")" && [ -n "$cwd" ] && [ "$cwd" != "$PWD" ]; then
-          builtin cd -- "$cwd"
-        fi
-        rm -f -- "$tmp"
-      }
-
-      function lg() {
-        export LAZYGIT_NEW_DIR_FILE=~/.lazygit/newdir
-        command lazygit "$@"
-        if [ -f "$LAZYGIT_NEW_DIR_FILE" ]; then
-          cd "$(cat "$LAZYGIT_NEW_DIR_FILE")"
-          rm -f "$LAZYGIT_NEW_DIR_FILE" > /dev/null
-        fi
-      }
-
-      if test -n "$KITTY_INSTALLATION_DIR"; then
-        export KITTY_SHELL_INTEGRATION="no-rc"
-        source "$KITTY_INSTALLATION_DIR/shell-integration/bash/kitty.bash"
-      fi
-
-      if [[ "$TERM" != "dumb" && "$TERM" != "linux" ]]; then
-        eval "$(${pkgs.starship}/bin/starship init bash --print-full-init)"
-      fi
     '';
   };
   environment.systemPackages = [ pkgs.eza ];

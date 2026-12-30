@@ -1,24 +1,8 @@
 { pkgs, ... }:
-let
-  # `y`: open yazi and cd to the last directory on exit (Nushell).
-  yaziNu = pkgs.writeTextDir "share/nushell/vendor/autoload/yazi.nu" ''
-    def --env y [...args] {
-      let tmp = (mktemp -t "yazi-cwd.XXXXXX")
-      ^yazi ...$args --cwd-file $tmp
-      let cwd = (open $tmp)
-      if $cwd != $env.PWD and ($cwd | path exists) {
-        cd $cwd
-      }
-      rm -fp $tmp
-    }
-  '';
-in
 {
   environment.systemPackages = [
     pkgs.trash-cli
-    yaziNu
   ];
-  environment.pathsToLink = [ "/share/nushell" ];
 
   programs.yazi = {
     enable = true;

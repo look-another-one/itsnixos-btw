@@ -1,9 +1,10 @@
 { pkgs, lib, ... }:
 {
+  imports = [ ./nvf.nix ];
   environment.systemPackages = with pkgs; [
     # Nix
     nixd
-    nixfmt
+    nixfmt-tree
 
     # Python
     python314
@@ -38,10 +39,8 @@
   };
   systemd.services.mysql.wantedBy = lib.mkForce [ ];
 
-  # Docker, rootless (manual start). Includes compose and buildx.
-  virtualisation.docker.rootless = {
-    enable = true;
-    setSocketVariable = true;
-  };
-  systemd.user.services.docker.wantedBy = lib.mkForce [ ];
+  systemd.tmpfiles.rules = [
+    "L+ /home/humenbeing/.config/zed - - - - /home/humenbeing/itsnixos-btw/config/zed"
+  ];
+  
 }

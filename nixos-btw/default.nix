@@ -7,7 +7,6 @@
     ../modules/system
     ../modules/desktop
     ../modules/shell
-    ../modules/editor/nvf.nix
     ../modules/dev
   ];
 
